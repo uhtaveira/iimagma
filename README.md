@@ -9,7 +9,7 @@
 
 ###
 
-<h2 align="center">🧑‍💻 Júlio César - iimagma/uhmagma</h2>
+<h2 align="center">🧑‍💻 Júlio César</h2>
 
 ###
 
